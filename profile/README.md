@@ -1,52 +1,74 @@
-## Hey, this is us 👋
+# Sparkcube Labs
 
-![An illustration showing a variety of differently themed Octocats. Monuments from different cities are indicated in the background like the Space Needle, Berlin Fernsehturm and Transamerica Pyramid.](https://user-images.githubusercontent.com/3369400/133268513-5bfe2f93-4402-42c9-a403-81c9e86934b6.jpeg)
+**Independent Software Engineering Laboratory**
 
-Yes, we are building GitHub on GitHub. In fact, we’ve been doing this since **October 19th, 2007**. That's when we made our first commit. Since then we pushed **over 2.5 million commits**, opened **over 1 million issues**, submitted roughly **650k pull requests** across **4357 repositories** from over **50 countries** 🤯. But that's just us. We are proud  to be part of the work of millions of developers, companies and robots across the solar system 🪐. Yes, [Robots](https://github.com/readme/featured/nasa-ingenuity-helicopter)!
+*Build. Test. Automate. Innovate.*
 
-### 🍿 An interconnected community
+## About
 
-The open source community is the 💗 heart of GitHub and fundamental to how we build software today. See for yourself:
+Sparkcube Labs is an independent engineering laboratory dedicated to practical software engineering, open-source experimentation and continuous learning.
 
-- [GitHub Sponsors](https://github.com/sponsors) helped support more than **5k** individuals and projects around the world 🌍
-- Open source projects on GitHub received a stunning **218 million** contributions 🚀 in the last year alone
-- **Every minute** a developer creates a new release 🏄 for a public project on GitHub
+Our mission is to explore modern technologies and build reliable, maintainable, reproducible and privacy-conscious software systems.
 
-Now that we are talking about the important things ☝️, are you contributing to open source? Yes? Okay, you rock! 🎸 If not, we can help you get started! Open source software is made by people just like you. Learn more about [how to contribute](https://opensource.guide/).
+## Engineering Domains
 
-### 🦦 Contributing to the ecosystem
+| Domain | Focus Areas |
+|---|---|
+| Software Quality Engineering | E2E testing, API testing, integration testing, test architecture |
+| Artificial Intelligence | Local LLMs, AI agents, MCP, AI-assisted development |
+| DevOps & Infrastructure | CI/CD, containers, Linux, cloud infrastructure |
+| Software Engineering | TypeScript, JavaScript, backend services, databases |
+| Blockchain & Privacy | Cardano, Midnight Network, privacy-preserving applications |
+| Internet of Things | Embedded systems, sensors, connected applications |
 
-We contribute to the tools 🔧 we rely on to build and run GitHub, while also maintaining 🧙‍♂️ our own open source projects like:
+## Engineering Labs
 
-- [GitHub CLI](https://github.com/cli/cli) - A command line tool for GitHub
-- [Git Large File Storage](https://github.com/git-lfs/git-lfs) - A git extension for versioning large files
-- [Primer](https://github.com/primer/css) - The GitHub design system
+Our ongoing and planned engineering experiments include:
 
-### 👓 Appendix
+- **Playwright Lab** — Scalable browser automation and end-to-end testing.
+- **API Testing Lab** — API testing, automated assertions and continuous testing.
+- **AI Engineering Lab** — Local language models, AI agents and developer workflows.
+- **DevOps Lab** — Reproducible infrastructure, containers and CI/CD pipelines.
+- **Observability Lab** — Application monitoring, performance and reliability.
 
-See what's next on our [public roadmap](https://github.com/github/roadmap) ✨ and [let us know](https://github.com/github/feedback) if you have any suggestions 🙇‍♂️. Oh, and by the way, we are always hiring talented, passionate people to [join our team](https://github.com/about/careers) 🙌.
+These projects are developed incrementally as practical engineering reference implementations.
 
-<details> 
-	<summary>"Tell me more, I can't get enough!"</summary>
-	<br>
-	<ul>
-	<li>GitHub is built using mighty 🔨 open source technologies like <a href="https://github.com/rails">Ruby on Rails</a>, <a href="https://github.com/golang">Go</a>, <a href="https://github.com/primer/">Primer</a>, <a href="https://github.com/reactjs">React</a> and <a href="https://github.com/apache/kafka">Kafka</a> among others.</li>
-		<li>The three open source projects GitHub members have most contributed 👩‍💻 to are:
-			<ul>
-				<li><a href="https://github.com/microsoft/vscode">Visual Studio Code</a></li>
-				<li><a href="https://github.com/rails/rails">Ruby on Rails</a></li>
-				<li><a href="https://github.com/Homebrew">Homebrew</a></li>
-			</ul>
-		</li>
-		<li>By the way, our <a href="https://github.com/github/docs">documentation</a> 🤓 is also open sourced</li>
-	</ul>
-</details>
+## Blockchain & IoT
+
+- [Midnight IoT Counter — Arduino Nesso N1](https://github.com/sparkcubelabs/midnight-iot-counter-nesso-n1): An experimental IoT application integrating embedded hardware, backend services, PostgreSQL and Midnight Network.
+
+## Engineering Principles
+
+- Reliability over unnecessary complexity.
+- Automation over repetitive manual work.
+- Reproducibility over undocumented configuration.
+- Evidence-based quality engineering.
+- Security and privacy by design.
+- Human accountability in AI-assisted engineering.
+- Continuous learning and knowledge sharing.
+
+## Technology Stack
+
+**Languages:** TypeScript, JavaScript, SQL
+
+**Quality Engineering:** Playwright, Vitest, Postman
+
+**Infrastructure:** Linux, Fedora, Podman, AWS, PostgreSQL
+
+**CI/CD:** GitHub Actions, Jenkins
+
+**AI:** Ollama, GitHub Copilot, Model Context Protocol
+
+**Blockchain:** Cardano, Midnight Network
+
+**IoT:** Arduino, embedded sensors
+
+## Connect
+
+- [Website](https://www.sparkcube.xyz)
+- [GitHub Repositories](https://github.com/orgs/sparkcubelabs/repositories)
+- [X / Twitter](https://x.com/sparkcube)
 
 ---
 
-<sub>🤫 Psst! You can create your own [organization README](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile).</sub>
-
-<!--
-Made with 🖤
-🙇‍♂️🎤⬇️
--->
+**Sparkcube Labs — Engineering through experimentation.**
