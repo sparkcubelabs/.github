@@ -1,2 +1,1 @@
-# .github
-Community health files for the @cardanosparkcube organization
+Sparkcube Labs organization profile, engineering principles and community documentation.
