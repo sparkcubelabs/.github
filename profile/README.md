@@ -24,7 +24,9 @@ The laboratory focuses on reliable software systems, intelligent test automation
 
 ## Featured Engineering Project
 
-### AI-Assisted API Quality Engineering Platform
+### [AI-Assisted API Quality Engineering Platform](https://github.com/sparkcubelabs/api-quality-engineering-portfolio)
+
+[View the professional engineering portfolio](https://github.com/sparkcubelabs/api-quality-engineering-portfolio)
 
 | Capability | Verified Inventory |
 |---|---:|
